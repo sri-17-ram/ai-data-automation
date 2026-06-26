@@ -1,0 +1,6 @@
+{
+  "name": "AI Data Automation SaaS Landing Page",
+  "description": "A premium, fully responsive landing page for an AI-powered Data Automation SaaS platform, featuring interactive bento-accordion hybrid cards, dynamic multi-currency pricing, and custom-tuned pure CSS layout transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
